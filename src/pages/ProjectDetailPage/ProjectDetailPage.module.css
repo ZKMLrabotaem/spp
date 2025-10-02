@@ -1,0 +1,27 @@
+.page {
+    padding: 20px 40px;
+}
+
+.backLink {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 1rem;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.backLink:hover {
+    text-decoration: underline;
+}
+
+.title {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.kanbanBoard {
+    display: flex;
+    gap: 20px;
+    padding: 20px 0;
+    overflow-x: auto;
+}
